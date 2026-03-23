@@ -1,0 +1,193 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<manifest identifier="_64cYvPwc4lT" version="1.0" xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <lom xmlns="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd">
+      <general>
+        <title>
+          <langstring xml:lang="x-none">Day 1 - Welcome to JD Finish Line &amp; Customer Care</langstring>
+        </title>
+      </general>
+      <lifecycle>
+        <version>
+          <langstring xml:lang="x-none">1</langstring>
+        </version>
+        <status>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">Final</langstring>
+          </value>
+        </status>
+      </lifecycle>
+      <metametadata>
+        <metadatascheme>ADL SCORM 1.2</metadatascheme>
+      </metametadata>
+      <educational>
+        <typicallearningtime>
+          <datetime>PT0H0M0S</datetime>
+        </typicallearningtime>
+      </educational>
+      <rights>
+        <cost>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </cost>
+        <copyrightandotherrestrictions>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </copyrightandotherrestrictions>
+      </rights>
+    </lom>
+  </metadata>
+  <organizations default="Day_1_-_Welcome_to_JD_Finish_Line_&amp;_Customer_Care_ORG">
+    <organization identifier="Day_1_-_Welcome_to_JD_Finish_Line_&amp;_Customer_Care_ORG">
+      <title>Day 1 - Welcome to JD Finish Line &amp; Customer Care</title>
+      <item identifier="Day_1_-_Welcome_to_JD_Finish_Line_&amp;_Customer_Care_SCO" isvisible="true" identifierref="__64cYvPwc4lT_RES">
+        <title>Day 1 - Welcome to JD Finish Line &amp; Customer Care</title>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="__64cYvPwc4lT_RES" type="webcontent" href="index_lms.html" adlcp:scormtype="sco">
+      <file href="story_content/thumbnail.jpg" />
+      <file href="mobile/5YUz3VtINGZ.png" />
+      <file href="mobile/6KXFls4mXFK_XY.png" />
+      <file href="mobile/5xYb1Udol6U.png" />
+      <file href="mobile/6e4HmUIh61A.png" />
+      <file href="mobile/6ehYUOI1cPj.png" />
+      <file href="mobile/672qcHtQAdI.png" />
+      <file href="mobile/6YD2n2njd1l.png" />
+      <file href="mobile/6n0XWIbamVg.png" />
+      <file href="mobile/6VCDV63gTVM.png" />
+      <file href="mobile/6ZOtivhP2d3.png" />
+      <file href="mobile/6f29tnJoxuE.png" />
+      <file href="mobile/6kTqYtqFo8F.png" />
+      <file href="mobile/6bxl6Dc4yID.png" />
+      <file href="mobile/63WAlIpWuBx.png" />
+      <file href="mobile/5ccwKnM7m0t.png" />
+      <file href="mobile/6CnRNulF9yn.png" />
+      <file href="mobile/6Lb48aUmjFA.png" />
+      <file href="mobile/5nEayWSxDI9.png" />
+      <file href="mobile/6kQjB0uXJy4.png" />
+      <file href="mobile/5sFp6ZR0w5L.png" />
+      <file href="mobile/6aLIfG4TZI6.png" />
+      <file href="mobile/6jF10qmqejn.png" />
+      <file href="mobile/60viEzwvwB2.png" />
+      <file href="mobile/6Zn73I7j8TU.png" />
+      <file href="mobile/6O4cbpI0G8x.png" />
+      <file href="mobile/5unPnozYlJ5.png" />
+      <file href="mobile/66LGALAupp8.png" />
+      <file href="mobile/6fE7tZg8hk6.png" />
+      <file href="mobile/5agoWzxMS1L_X.png" />
+      <file href="mobile/6q42euyQsXT.png" />
+      <file href="mobile/6TmclNqcn4P.png" />
+      <file href="mobile/6Y9viml11wo.png" />
+      <file href="mobile/5ahOWTZ5EAn.png" />
+      <file href="mobile/6LRQgXN6BYW.png" />
+      <file href="mobile/5aHGfqbU9F4.png" />
+      <file href="mobile/6Ez0CGDPQY4.png" />
+      <file href="mobile/6qsyswdLruQ.png" />
+      <file href="mobile/6pzY68yFzbT.png" />
+      <file href="mobile/6gElLXVE2WX.png" />
+      <file href="mobile/5p5oimnwnOZ_Y.png" />
+      <file href="mobile/6iWgxdbzORL.png" />
+      <file href="mobile/69ZHE9fZpxa.png" />
+      <file href="mobile/5okhbug8d40.png" />
+      <file href="mobile/694Rp1QOZBr.png" />
+      <file href="mobile/66ltxzwSkj6.png" />
+      <file href="mobile/5dzglvVhMYP.png" />
+      <file href="mobile/6HcX0Qmpky2.png" />
+      <file href="mobile/6AhlFmKOMrp.png" />
+      <file href="mobile/6JsR15DMjFX.png" />
+      <file href="mobile/5XjNiUltuM6.png" />
+      <file href="mobile/6fcCILsMoEa.png" />
+      <file href="mobile/5sgxiVEsdkG.png" />
+      <file href="mobile/6Jofc3tLM22.png" />
+      <file href="mobile/6TqXB5CRs9F.png" />
+      <file href="mobile/6GXkLpxUf0o.png" />
+      <file href="mobile/6a46li2c4t0.png" />
+      <file href="mobile/6FhKGaDPssD.png" />
+      <file href="mobile/6hGSBPXQWl3.png" />
+      <file href="mobile/5h6XK4PsX72.png" />
+      <file href="mobile/6fxNmCqJPUf.png" />
+      <file href="mobile/6iiddZjm1f4.png" />
+      <file href="mobile/6nwprzBjx08.png" />
+      <file href="mobile/6T2zRs5mCW1.png" />
+      <file href="mobile/5stR11tDkJ6.png" />
+      <file href="mobile/5hT5op194n0.png" />
+      <file href="mobile/6dl5JFl1mbe.png" />
+      <file href="mobile/5j8YzaIGzbl.png" />
+      <file href="mobile/5gY16RsCSDS.png" />
+      <file href="mobile/6XcEHHqAsdt.png" />
+      <file href="mobile/6GFhP4aqm3z.png" />
+      <file href="mobile/5iOFVLIGTmn.png" />
+      <file href="mobile/6j2NXKzOn5x.png" />
+      <file href="mobile/5oQIg4DjAsA_XY.png" />
+      <file href="mobile/62bulfPpM7h.png" />
+      <file href="mobile/6b6KSSa8Nw4.png" />
+      <file href="mobile/6RwV1JSBka0.png" />
+      <file href="mobile/6VITuTzX61x.png" />
+      <file href="mobile/5UlJqNcLcbf.png" />
+      <file href="mobile/6QatAl1d2vU.png" />
+      <file href="mobile/60vSqvO0YTr.png" />
+      <file href="mobile/5iWo075Q6UN.png" />
+      <file href="mobile/5VWWYjABspq.png" />
+      <file href="mobile/6cYX3KLiIdo.png" />
+      <file href="mobile/5oZ0mDGstmd.png" />
+      <file href="mobile/5aLzP2R4byr.png" />
+      <file href="mobile/5gcAc5pioVo.png" />
+      <file href="mobile/5oM6GQADIPE.png" />
+      <file href="mobile/6KWV2vv3T3b.png" />
+      <file href="mobile/6IOpbEBSZb5.png" />
+      <file href="mobile/6LWjRLgJwrP.png" />
+      <file href="meta.xml" />
+      <file href="story_content/user.js" />
+      <file href="mobile/txt__default_6Vqg0Xn1ZQL.png" />
+      <file href="html5/data/css/output.min.css" />
+      <file href="html5/data/js/5a9U7yXv16c.js" />
+      <file href="html5/data/js/5dxupWGkaFv.js" />
+      <file href="html5/data/js/5ivJm3zZcg3.js" />
+      <file href="html5/data/js/6AHGfVNUphy.js" />
+      <file href="html5/data/js/6awMy6sRyAC.js" />
+      <file href="html5/data/js/6e247x6Z8C0.js" />
+      <file href="html5/data/js/6ev6Yo9uvkx.js" />
+      <file href="html5/data/js/6KUMmYQyOuG.js" />
+      <file href="html5/data/js/6NgZCBOp3aJ.js" />
+      <file href="html5/data/js/6OQJA1qvf3E.js" />
+      <file href="html5/data/js/6RODeCXUmx5.js" />
+      <file href="html5/data/js/6TarWOlTOHM.js" />
+      <file href="html5/data/js/6YmU19GK06B.js" />
+      <file href="html5/data/js/data.js" />
+      <file href="html5/data/js/frame.js" />
+      <file href="html5/data/js/paths.js" />
+      <file href="html5/lib/scripts/bootstrapper.min.js" />
+      <file href="html5/lib/scripts/frame.desktop.min.js" />
+      <file href="html5/lib/scripts/frame.mobile.min.js" />
+      <file href="html5/lib/scripts/slides.min.js" />
+      <file href="html5/lib/stylesheets/desktop.min.css" />
+      <file href="html5/lib/stylesheets/mobile.min.css" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-bold.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-light.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-regular.woff" />
+      <file href="analytics-frame.html" />
+      <file href="story.html" />
+      <file href="index_lms.html" />
+      <file href="lms/AICCComm.html" />
+      <file href="lms/blank.html" />
+      <file href="lms/browsersniff.js" />
+      <file href="lms/goodbye.html" />
+      <file href="lms/scormdriver.js" />
+    </resource>
+  </resources>
+</manifest>
